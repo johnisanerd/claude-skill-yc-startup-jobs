@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-yc-startup-jobs",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Benchmark what YC startup jobs pay. Samples Y Combinator and top-investor postings and parses salary and equity into numbers you can average.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-yc-startup-jobs",
+      "source": "./apify-yc-startup-jobs",
+      "skills": "./",
+      "description": "Benchmark what YC startup jobs pay. Samples Y Combinator and top-investor postings and parses salary and equity into numbers you can average.",
+      "keywords": ["apify","wellfound","yc","startup-jobs","salary","equity","mcp","claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
